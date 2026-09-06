@@ -2,13 +2,13 @@
 
 Status: Prototype / active documentation
 
-This project is an ESP32-CAM based RC vehicle built to combine live video, browser control, gamepad input, DC motor driving, soldered wiring, power conversion, and a 3D-printed chassis.
+I built this ESP32-CAM based RC vehicle to combine live video, browser control, gamepad input, DC motor driving, soldered wiring, power conversion, and a 3D-printed chassis.
 
 ![Web-controlled ESP32-CAM RC car](media/Main.jpg)
 
 ## Overview
 
-The goal was to build a compact vehicle that could stream video and respond to remote input over WiFi. The project combines embedded networking, motor control, camera streaming, power-system integration, and mechanical iteration in one small platform.
+My goal was to build a compact vehicle that could stream video and respond to remote input over WiFi. The project combines embedded networking, motor control, camera streaming, power-system integration, and mechanical iteration in one small platform.
 
 ## System Architecture
 
@@ -21,7 +21,7 @@ The goal was to build a compact vehicle that could stream video and respond to r
 
 ## Hardware
 
-The ESP32-CAM handles the video stream and control interface. Motor outputs are routed through the L298N driver, and the power system boosts the 1S battery voltage for the electronics and drive system. Wiring was soldered to protoboard with female connector pins so parts could be replaced during testing.
+The ESP32-CAM handles the video stream and control interface. I routed the motor outputs through the L298N driver, and the power system boosts the 1S battery voltage for the electronics and drive system. I soldered the wiring to protoboard with female connector pins so parts could be replaced during testing.
 
 ![RC car electronics parts](media/Parts1.png)
 
@@ -31,15 +31,15 @@ The ESP32-CAM handles the video stream and control interface. Motor outputs are 
 
 ## Build
 
-The chassis was designed in Tinkercad and printed on a Kobra 3. The build process focused on fitting the ESP32-CAM, motor driver, battery hardware, wiring, and printed mechanical parts into a compact vehicle.
+I designed the chassis in Tinkercad and printed it on a Kobra 3. The build process focused on fitting the ESP32-CAM, motor driver, battery hardware, wiring, and printed mechanical parts into a compact vehicle.
 
 ## Firmware / Software
 
-The project uses the ESP32-CAM to provide live video and receive control input. Future repo updates should include the firmware source, pin map, setup instructions, and any browser-control code that can be shared cleanly.
+I used the ESP32-CAM to provide live video and receive control input. Future repo updates should include the firmware source, pin map, setup instructions, and any browser-control code that can be shared cleanly.
 
 ## Testing Status
 
-The portfolio page documents combined testing of the drive electronics, camera stream, control pins, and gamepad input. More complete repo documentation should eventually add measured range, control latency, battery runtime, motor current, and known limitations.
+My portfolio page documents combined testing of the drive electronics, camera stream, control pins, and gamepad input. More complete repo documentation should eventually add measured range, control latency, battery runtime, motor current, and known limitations.
 
 ## What This Demonstrates
 
