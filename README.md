@@ -8,7 +8,7 @@ I built this ESP32-CAM based RC vehicle to combine live video, browser control, 
 
 ## Overview
 
-My goal was to build a compact vehicle that could stream video and respond to remote input over WiFi. The project combines embedded networking, motor control, camera streaming, power-system integration, and mechanical iteration in one small platform.
+I built a compact vehicle that streams video and responds to remote input over WiFi. It combines embedded networking, motor control, camera streaming, power conversion, and a 3D-printed chassis in one small platform.
 
 ## System Architecture
 
@@ -39,9 +39,9 @@ I used the ESP32-CAM to provide live video and receive control input. Future rep
 
 ## Testing Status
 
-The completed car drives under remote input while streaming live video from the ESP32-CAM. I tested the drive electronics, camera stream, control pins, web interface, and gamepad input together. More complete repo documentation should add measured range, control latency, battery runtime, motor current, and known limitations.
+The completed car drives under remote input while streaming live video from the ESP32-CAM. I tested the drive electronics, camera stream, control pins, web interface, and gamepad input together.
 
-## What This Demonstrates
+## Project Work
 
 - ESP32-CAM video/control setup
 - WiFi/browser-based embedded control
