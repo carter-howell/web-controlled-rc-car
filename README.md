@@ -35,28 +35,11 @@ I designed the chassis in Tinkercad and printed it on a Kobra 3. The build proce
 
 ## Firmware / Software
 
-I used the ESP32-CAM to provide live video and receive control input. Future repo updates should include the firmware source, pin map, setup instructions, and any browser-control code that can be shared cleanly.
+I used the ESP32-CAM to provide live video and receive control input.
 
 ## Testing
 
 The completed car drives under remote input while streaming live video from the ESP32-CAM. I tested the drive electronics, camera stream, control pins, web interface, and gamepad input together.
-
-## Project Work
-
-- ESP32-CAM video/control setup
-- WiFi/browser-based embedded control
-- DC motor direction control through an L298N driver
-- 1S battery power with a boost converter
-- Soldered prototyping and replaceable connectors
-- Mechanical iteration with 3D-printed parts
-
-## Future Improvements
-
-- Add firmware source and pin mapping.
-- Add wiring diagram or block diagram.
-- Add measured runtime, range, and latency.
-- Document the browser-control interface.
-- Add a short demo video or GIF.
 
 ## Portfolio
 
