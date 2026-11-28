@@ -1,6 +1,6 @@
 # Web-Controlled ESP32-CAM RC Car
 
-Status: Working RC car / active improvements
+Status: Working
 
 I built this ESP32-CAM based RC vehicle to combine live video, browser control, gamepad input, DC motor driving, soldered wiring, power conversion, and a 3D-printed chassis.
 
